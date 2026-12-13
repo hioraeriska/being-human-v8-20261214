@@ -6,10 +6,11 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const setup = "Drafted 'per my last email' for 17 minutes, sent it to my sister,";
-const punch = "who replied 'per my last snack' and ate the evidence";
+const reply = "who replied 'per my last snack'";
+const evidence = "and ate the evidence";
 const rating = "★★★★★";
 
-const review = `${setup} ${punch} ${rating}`;
+const review = [setup, reply, evidence, rating].join(" ");
 
 const here = dirname(fileURLToPath(import.meta.url));
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
